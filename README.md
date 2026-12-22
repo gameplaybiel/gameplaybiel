@@ -12,6 +12,7 @@ Desenvolvedor apaixonado por tecnologia, focado em **Java com Spring Boot**, **a
     <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </div>
+<p>Meu portfólio pessoal: https://myportfolio-gabriel.netlify.app/</p>
 
 ---
 ## 🛠️ Habilidades Técnicas
