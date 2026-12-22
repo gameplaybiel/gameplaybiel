@@ -10,9 +10,6 @@ Desenvolvedor apaixonado por tecnologia, focado em **Java com Spring Boot**, **a
   </a>
   <a href="https://www.linkedin.com/in/gabrielconceicao18/" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a> 
-  <a href="https://myportfolio-gabriel.netlify.app/" target="_blank">
-    <img src="https://shields.io" alt="Portfolio" />
   </a>
 </div>
 
